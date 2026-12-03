@@ -1,0 +1,2297 @@
+[
+  {
+    "ip": "192.211.52.146",
+    "port": 444,
+    "ac": 302,
+    "sid": 5724,
+    "active": true,
+    "weight": 307,
+    "cluster": 8
+  },
+  {
+    "ip": "[2604:4500:6:5a0:0:0:0:2]",
+    "port": 444,
+    "ac": 302,
+    "sid": 5724,
+    "active": true,
+    "weight": 307,
+    "cluster": 1008
+  },
+  {
+    "ip": "192.211.52.146",
+    "port": 475,
+    "ac": 354,
+    "sid": 7477,
+    "active": false,
+    "weight": 359,
+    "cluster": 8
+  },
+  {
+    "ip": "[2604:4500:6:5a0:0:0:0:2]",
+    "port": 475,
+    "ac": 354,
+    "sid": 7477,
+    "active": false,
+    "weight": 359,
+    "cluster": 1008
+  },
+  {
+    "ip": "192.211.52.146",
+    "port": 443,
+    "ac": 359,
+    "sid": 9437,
+    "active": false,
+    "weight": 364,
+    "cluster": 8
+  },
+  {
+    "ip": "[2604:4500:6:5a0:0:0:0:2]",
+    "port": 443,
+    "ac": 359,
+    "sid": 9437,
+    "active": false,
+    "weight": 364,
+    "cluster": 1008
+  },
+  {
+    "ip": "103.4.29.17",
+    "port": 444,
+    "ac": 253,
+    "sid": 7380,
+    "active": true,
+    "weight": 258,
+    "cluster": 16
+  },
+  {
+    "ip": "103.4.29.17",
+    "port": 475,
+    "ac": 292,
+    "sid": 8966,
+    "active": false,
+    "weight": 297,
+    "cluster": 16
+  },
+  {
+    "ip": "103.4.29.17",
+    "port": 443,
+    "ac": 285,
+    "sid": 7539,
+    "active": false,
+    "weight": 290,
+    "cluster": 16
+  },
+  {
+    "ip": "185.199.38.101",
+    "port": 444,
+    "ac": 93,
+    "sid": 3586,
+    "active": true,
+    "weight": 98,
+    "cluster": 17
+  },
+  {
+    "ip": "185.199.38.101",
+    "port": 443,
+    "ac": 353,
+    "sid": 6644,
+    "active": false,
+    "weight": 358,
+    "cluster": 17
+  },
+  {
+    "ip": "185.199.38.101",
+    "port": 475,
+    "ac": 351,
+    "sid": 5399,
+    "active": false,
+    "weight": 356,
+    "cluster": 17
+  },
+  {
+    "ip": "107.155.76.138",
+    "port": 444,
+    "ac": 324,
+    "sid": 7771,
+    "active": true,
+    "weight": 329,
+    "cluster": 25
+  },
+  {
+    "ip": "[2604:8380:2e00:5:0:0:0:2]",
+    "port": 444,
+    "ac": 324,
+    "sid": 7771,
+    "active": true,
+    "weight": 329,
+    "cluster": 1025
+  },
+  {
+    "ip": "107.155.76.138",
+    "port": 443,
+    "ac": 354,
+    "sid": 4116,
+    "active": false,
+    "weight": 359,
+    "cluster": 25
+  },
+  {
+    "ip": "[2604:8380:2e00:5:0:0:0:2]",
+    "port": 443,
+    "ac": 354,
+    "sid": 4116,
+    "active": false,
+    "weight": 359,
+    "cluster": 1025
+  },
+  {
+    "ip": "107.155.76.138",
+    "port": 475,
+    "ac": 358,
+    "sid": 6383,
+    "active": false,
+    "weight": 363,
+    "cluster": 25
+  },
+  {
+    "ip": "[2604:8380:2e00:5:0:0:0:2]",
+    "port": 475,
+    "ac": 358,
+    "sid": 6383,
+    "active": false,
+    "weight": 363,
+    "cluster": 1025
+  },
+  {
+    "ip": "51.161.209.120",
+    "port": 444,
+    "ac": 211,
+    "sid": 7531,
+    "active": true,
+    "weight": 216,
+    "cluster": 9
+  },
+  {
+    "ip": "[2402:1f00:8201:578:0:0:0:0]",
+    "port": 444,
+    "ac": 211,
+    "sid": 7531,
+    "active": true,
+    "weight": 216,
+    "cluster": 1009
+  },
+  {
+    "ip": "51.161.208.162",
+    "port": 444,
+    "ac": 352,
+    "sid": 4305,
+    "active": false,
+    "weight": 357,
+    "cluster": 9
+  },
+  {
+    "ip": "[2402:1f00:8201:4a2:0:0:0:0]",
+    "port": 444,
+    "ac": 352,
+    "sid": 4305,
+    "active": false,
+    "weight": 357,
+    "cluster": 1009
+  },
+  {
+    "ip": "51.161.209.120",
+    "port": 443,
+    "ac": 39,
+    "sid": 6698,
+    "active": false,
+    "weight": 44,
+    "cluster": 9
+  },
+  {
+    "ip": "[2402:1f00:8201:578:0:0:0:0]",
+    "port": 443,
+    "ac": 39,
+    "sid": 6698,
+    "active": false,
+    "weight": 44,
+    "cluster": 1009
+  },
+  {
+    "ip": "51.161.208.162",
+    "port": 443,
+    "ac": 355,
+    "sid": 9329,
+    "active": false,
+    "weight": 360,
+    "cluster": 9
+  },
+  {
+    "ip": "[2402:1f00:8201:4a2:0:0:0:0]",
+    "port": 443,
+    "ac": 355,
+    "sid": 9329,
+    "active": false,
+    "weight": 360,
+    "cluster": 1009
+  },
+  {
+    "ip": "51.161.209.120",
+    "port": 475,
+    "ac": 354,
+    "sid": 5728,
+    "active": false,
+    "weight": 359,
+    "cluster": 9
+  },
+  {
+    "ip": "[2402:1f00:8201:578:0:0:0:0]",
+    "port": 475,
+    "ac": 354,
+    "sid": 5728,
+    "active": false,
+    "weight": 359,
+    "cluster": 1009
+  },
+  {
+    "ip": "51.161.208.162",
+    "port": 475,
+    "ac": 356,
+    "sid": 2292,
+    "active": false,
+    "weight": 361,
+    "cluster": 9
+  },
+  {
+    "ip": "[2402:1f00:8201:4a2:0:0:0:0]",
+    "port": 475,
+    "ac": 356,
+    "sid": 2292,
+    "active": false,
+    "weight": 361,
+    "cluster": 1009
+  },
+  {
+    "ip": "94.20.222.150",
+    "port": 444,
+    "ac": 250,
+    "sid": 4490,
+    "active": true,
+    "weight": 255,
+    "cluster": 33
+  },
+  {
+    "ip": "94.20.222.150",
+    "port": 443,
+    "ac": 355,
+    "sid": 5362,
+    "active": false,
+    "weight": 360,
+    "cluster": 33
+  },
+  {
+    "ip": "94.20.222.150",
+    "port": 475,
+    "ac": 352,
+    "sid": 7901,
+    "active": false,
+    "weight": 357,
+    "cluster": 33
+  },
+  {
+    "ip": "57.129.37.42",
+    "port": 444,
+    "ac": 38,
+    "sid": 4263,
+    "active": true,
+    "weight": 43,
+    "cluster": 2
+  },
+  {
+    "ip": "[2001:41d0:700:782a:0:0:0:0]",
+    "port": 444,
+    "ac": 38,
+    "sid": 4263,
+    "active": true,
+    "weight": 43,
+    "cluster": 1002
+  },
+  {
+    "ip": "162.19.235.91",
+    "port": 444,
+    "ac": 313,
+    "sid": 8902,
+    "active": true,
+    "weight": 318,
+    "cluster": 2
+  },
+  {
+    "ip": "[2001:41d0:700:735b:0:0:0:0]",
+    "port": 444,
+    "ac": 313,
+    "sid": 8902,
+    "active": true,
+    "weight": 318,
+    "cluster": 1002
+  },
+  {
+    "ip": "57.129.37.44",
+    "port": 444,
+    "ac": 348,
+    "sid": 2407,
+    "active": false,
+    "weight": 353,
+    "cluster": 2
+  },
+  {
+    "ip": "[2001:41d0:700:782c:0:0:0:0]",
+    "port": 444,
+    "ac": 348,
+    "sid": 2407,
+    "active": false,
+    "weight": 353,
+    "cluster": 1002
+  },
+  {
+    "ip": "57.129.37.42",
+    "port": 443,
+    "ac": 350,
+    "sid": 9637,
+    "active": false,
+    "weight": 355,
+    "cluster": 2
+  },
+  {
+    "ip": "[2001:41d0:700:782a:0:0:0:0]",
+    "port": 443,
+    "ac": 350,
+    "sid": 9637,
+    "active": false,
+    "weight": 355,
+    "cluster": 1002
+  },
+  {
+    "ip": "162.19.235.91",
+    "port": 443,
+    "ac": 358,
+    "sid": 5866,
+    "active": false,
+    "weight": 363,
+    "cluster": 2
+  },
+  {
+    "ip": "[2001:41d0:700:735b:0:0:0:0]",
+    "port": 443,
+    "ac": 358,
+    "sid": 5866,
+    "active": false,
+    "weight": 363,
+    "cluster": 1002
+  },
+  {
+    "ip": "57.129.37.44",
+    "port": 443,
+    "ac": 354,
+    "sid": 6934,
+    "active": false,
+    "weight": 359,
+    "cluster": 2
+  },
+  {
+    "ip": "[2001:41d0:700:782c:0:0:0:0]",
+    "port": 443,
+    "ac": 354,
+    "sid": 6934,
+    "active": false,
+    "weight": 359,
+    "cluster": 1002
+  },
+  {
+    "ip": "57.129.37.42",
+    "port": 475,
+    "ac": 351,
+    "sid": 5608,
+    "active": false,
+    "weight": 356,
+    "cluster": 2
+  },
+  {
+    "ip": "[2001:41d0:700:782a:0:0:0:0]",
+    "port": 475,
+    "ac": 351,
+    "sid": 5608,
+    "active": false,
+    "weight": 356,
+    "cluster": 1002
+  },
+  {
+    "ip": "162.19.235.91",
+    "port": 475,
+    "ac": 355,
+    "sid": 2869,
+    "active": false,
+    "weight": 360,
+    "cluster": 2
+  },
+  {
+    "ip": "[2001:41d0:700:735b:0:0:0:0]",
+    "port": 475,
+    "ac": 355,
+    "sid": 2869,
+    "active": false,
+    "weight": 360,
+    "cluster": 1002
+  },
+  {
+    "ip": "57.129.37.44",
+    "port": 475,
+    "ac": 360,
+    "sid": 8255,
+    "active": false,
+    "weight": 365,
+    "cluster": 2
+  },
+  {
+    "ip": "[2001:41d0:700:782c:0:0:0:0]",
+    "port": 475,
+    "ac": 360,
+    "sid": 8255,
+    "active": false,
+    "weight": 365,
+    "cluster": 1002
+  },
+  {
+    "ip": "23.29.125.178",
+    "port": 444,
+    "ac": 310,
+    "sid": 8400,
+    "active": true,
+    "weight": 315,
+    "cluster": 10
+  },
+  {
+    "ip": "[2604:4500:a:432:0:0:0:2]",
+    "port": 444,
+    "ac": 310,
+    "sid": 8400,
+    "active": true,
+    "weight": 315,
+    "cluster": 1010
+  },
+  {
+    "ip": "107.155.83.170",
+    "port": 444,
+    "ac": 356,
+    "sid": 8070,
+    "active": false,
+    "weight": 361,
+    "cluster": 10
+  },
+  {
+    "ip": "[2604:4500:a:2b:0:0:0:2]",
+    "port": 444,
+    "ac": 356,
+    "sid": 8070,
+    "active": false,
+    "weight": 361,
+    "cluster": 1010
+  },
+  {
+    "ip": "23.227.195.74",
+    "port": 444,
+    "ac": 357,
+    "sid": 4164,
+    "active": false,
+    "weight": 362,
+    "cluster": 10
+  },
+  {
+    "ip": "[2604:4500:a:293:0:0:0:2]",
+    "port": 444,
+    "ac": 357,
+    "sid": 4164,
+    "active": false,
+    "weight": 362,
+    "cluster": 1010
+  },
+  {
+    "ip": "23.29.125.178",
+    "port": 443,
+    "ac": 357,
+    "sid": 9259,
+    "active": false,
+    "weight": 362,
+    "cluster": 10
+  },
+  {
+    "ip": "[2604:4500:a:432:0:0:0:2]",
+    "port": 443,
+    "ac": 357,
+    "sid": 9259,
+    "active": false,
+    "weight": 362,
+    "cluster": 1010
+  },
+  {
+    "ip": "107.155.83.170",
+    "port": 443,
+    "ac": 354,
+    "sid": 8920,
+    "active": false,
+    "weight": 359,
+    "cluster": 10
+  },
+  {
+    "ip": "[2604:4500:a:2b:0:0:0:2]",
+    "port": 443,
+    "ac": 354,
+    "sid": 8920,
+    "active": false,
+    "weight": 359,
+    "cluster": 1010
+  },
+  {
+    "ip": "23.227.195.74",
+    "port": 443,
+    "ac": 359,
+    "sid": 9566,
+    "active": false,
+    "weight": 364,
+    "cluster": 10
+  },
+  {
+    "ip": "[2604:4500:a:293:0:0:0:2]",
+    "port": 443,
+    "ac": 359,
+    "sid": 9566,
+    "active": false,
+    "weight": 364,
+    "cluster": 1010
+  },
+  {
+    "ip": "23.29.125.178",
+    "port": 475,
+    "ac": 356,
+    "sid": 7711,
+    "active": false,
+    "weight": 361,
+    "cluster": 10
+  },
+  {
+    "ip": "[2604:4500:a:432:0:0:0:2]",
+    "port": 475,
+    "ac": 356,
+    "sid": 7711,
+    "active": false,
+    "weight": 361,
+    "cluster": 1010
+  },
+  {
+    "ip": "107.155.83.170",
+    "port": 475,
+    "ac": 355,
+    "sid": 6211,
+    "active": false,
+    "weight": 360,
+    "cluster": 10
+  },
+  {
+    "ip": "[2604:4500:a:2b:0:0:0:2]",
+    "port": 475,
+    "ac": 355,
+    "sid": 6211,
+    "active": false,
+    "weight": 360,
+    "cluster": 1010
+  },
+  {
+    "ip": "23.227.195.74",
+    "port": 475,
+    "ac": 353,
+    "sid": 2761,
+    "active": false,
+    "weight": 358,
+    "cluster": 10
+  },
+  {
+    "ip": "[2604:4500:a:293:0:0:0:2]",
+    "port": 475,
+    "ac": 353,
+    "sid": 2761,
+    "active": false,
+    "weight": 358,
+    "cluster": 1010
+  },
+  {
+    "ip": "217.138.162.194",
+    "port": 444,
+    "ac": 290,
+    "sid": 9670,
+    "active": true,
+    "weight": 295,
+    "cluster": 18
+  },
+  {
+    "ip": "217.138.162.194",
+    "port": 475,
+    "ac": 353,
+    "sid": 9706,
+    "active": false,
+    "weight": 358,
+    "cluster": 18
+  },
+  {
+    "ip": "217.138.162.194",
+    "port": 443,
+    "ac": 352,
+    "sid": 3088,
+    "active": false,
+    "weight": 357,
+    "cluster": 18
+  },
+  {
+    "ip": "57.128.202.109",
+    "port": 444,
+    "ac": 58,
+    "sid": 5574,
+    "active": true,
+    "weight": 63,
+    "cluster": 26
+  },
+  {
+    "ip": "[2001:41d0:602:556d:0:0:0:0]",
+    "port": 444,
+    "ac": 58,
+    "sid": 5574,
+    "active": true,
+    "weight": 63,
+    "cluster": 1026
+  },
+  {
+    "ip": "57.128.202.110",
+    "port": 444,
+    "ac": 356,
+    "sid": 7707,
+    "active": false,
+    "weight": 361,
+    "cluster": 26
+  },
+  {
+    "ip": "[2001:41d0:602:556e:0:0:0:0]",
+    "port": 444,
+    "ac": 356,
+    "sid": 7707,
+    "active": false,
+    "weight": 361,
+    "cluster": 1026
+  },
+  {
+    "ip": "57.128.202.111",
+    "port": 444,
+    "ac": 353,
+    "sid": 9163,
+    "active": false,
+    "weight": 358,
+    "cluster": 26
+  },
+  {
+    "ip": "[2001:41d0:602:556f:0:0:0:0]",
+    "port": 444,
+    "ac": 353,
+    "sid": 9163,
+    "active": false,
+    "weight": 358,
+    "cluster": 1026
+  },
+  {
+    "ip": "57.128.202.109",
+    "port": 443,
+    "ac": 356,
+    "sid": 4368,
+    "active": false,
+    "weight": 361,
+    "cluster": 26
+  },
+  {
+    "ip": "[2001:41d0:602:556d:0:0:0:0]",
+    "port": 443,
+    "ac": 356,
+    "sid": 4368,
+    "active": false,
+    "weight": 361,
+    "cluster": 1026
+  },
+  {
+    "ip": "57.128.202.110",
+    "port": 443,
+    "ac": 360,
+    "sid": 4646,
+    "active": false,
+    "weight": 365,
+    "cluster": 26
+  },
+  {
+    "ip": "[2001:41d0:602:556e:0:0:0:0]",
+    "port": 443,
+    "ac": 360,
+    "sid": 4646,
+    "active": false,
+    "weight": 365,
+    "cluster": 1026
+  },
+  {
+    "ip": "57.128.202.111",
+    "port": 443,
+    "ac": 359,
+    "sid": 6117,
+    "active": false,
+    "weight": 364,
+    "cluster": 26
+  },
+  {
+    "ip": "[2001:41d0:602:556f:0:0:0:0]",
+    "port": 443,
+    "ac": 359,
+    "sid": 6117,
+    "active": false,
+    "weight": 364,
+    "cluster": 1026
+  },
+  {
+    "ip": "57.128.202.109",
+    "port": 475,
+    "ac": 355,
+    "sid": 3336,
+    "active": false,
+    "weight": 360,
+    "cluster": 26
+  },
+  {
+    "ip": "[2001:41d0:602:556d:0:0:0:0]",
+    "port": 475,
+    "ac": 355,
+    "sid": 3336,
+    "active": false,
+    "weight": 360,
+    "cluster": 1026
+  },
+  {
+    "ip": "57.128.202.110",
+    "port": 475,
+    "ac": 359,
+    "sid": 6377,
+    "active": false,
+    "weight": 364,
+    "cluster": 26
+  },
+  {
+    "ip": "[2001:41d0:602:556e:0:0:0:0]",
+    "port": 475,
+    "ac": 359,
+    "sid": 6377,
+    "active": false,
+    "weight": 364,
+    "cluster": 1026
+  },
+  {
+    "ip": "57.128.202.111",
+    "port": 475,
+    "ac": 353,
+    "sid": 4622,
+    "active": false,
+    "weight": 358,
+    "cluster": 26
+  },
+  {
+    "ip": "[2001:41d0:602:556f:0:0:0:0]",
+    "port": 475,
+    "ac": 353,
+    "sid": 4622,
+    "active": false,
+    "weight": 358,
+    "cluster": 1026
+  },
+  {
+    "ip": "107.155.98.194",
+    "port": 444,
+    "ac": 329,
+    "sid": 3619,
+    "active": true,
+    "weight": 334,
+    "cluster": 3
+  },
+  {
+    "ip": "[2604:8380:2f00:16:0:0:0:2]",
+    "port": 444,
+    "ac": 329,
+    "sid": 3619,
+    "active": true,
+    "weight": 334,
+    "cluster": 1003
+  },
+  {
+    "ip": "107.155.98.194",
+    "port": 443,
+    "ac": 358,
+    "sid": 2497,
+    "active": false,
+    "weight": 363,
+    "cluster": 3
+  },
+  {
+    "ip": "[2604:8380:2f00:16:0:0:0:2]",
+    "port": 443,
+    "ac": 358,
+    "sid": 2497,
+    "active": false,
+    "weight": 363,
+    "cluster": 1003
+  },
+  {
+    "ip": "107.155.98.194",
+    "port": 475,
+    "ac": 352,
+    "sid": 4614,
+    "active": false,
+    "weight": 357,
+    "cluster": 3
+  },
+  {
+    "ip": "[2604:8380:2f00:16:0:0:0:2]",
+    "port": 475,
+    "ac": 352,
+    "sid": 4614,
+    "active": false,
+    "weight": 357,
+    "cluster": 1003
+  },
+  {
+    "ip": "198.244.231.35",
+    "port": 444,
+    "ac": 176,
+    "sid": 6622,
+    "active": true,
+    "weight": 181,
+    "cluster": 27
+  },
+  {
+    "ip": "[2001:41d0:800:4623:0:0:0:0]",
+    "port": 444,
+    "ac": 176,
+    "sid": 6622,
+    "active": true,
+    "weight": 181,
+    "cluster": 1027
+  },
+  {
+    "ip": "198.244.228.230",
+    "port": 444,
+    "ac": 356,
+    "sid": 2891,
+    "active": false,
+    "weight": 361,
+    "cluster": 27
+  },
+  {
+    "ip": "[2001:41d0:800:45e6:0:0:0:0]",
+    "port": 444,
+    "ac": 356,
+    "sid": 2891,
+    "active": false,
+    "weight": 361,
+    "cluster": 1027
+  },
+  {
+    "ip": "198.244.231.35",
+    "port": 443,
+    "ac": 357,
+    "sid": 5651,
+    "active": false,
+    "weight": 362,
+    "cluster": 27
+  },
+  {
+    "ip": "[2001:41d0:800:4623:0:0:0:0]",
+    "port": 443,
+    "ac": 357,
+    "sid": 5651,
+    "active": false,
+    "weight": 362,
+    "cluster": 1027
+  },
+  {
+    "ip": "198.244.228.230",
+    "port": 443,
+    "ac": 361,
+    "sid": 4620,
+    "active": false,
+    "weight": 366,
+    "cluster": 27
+  },
+  {
+    "ip": "[2001:41d0:800:45e6:0:0:0:0]",
+    "port": 443,
+    "ac": 361,
+    "sid": 4620,
+    "active": false,
+    "weight": 366,
+    "cluster": 1027
+  },
+  {
+    "ip": "198.244.231.35",
+    "port": 475,
+    "ac": 358,
+    "sid": 3442,
+    "active": false,
+    "weight": 363,
+    "cluster": 27
+  },
+  {
+    "ip": "[2001:41d0:800:4623:0:0:0:0]",
+    "port": 475,
+    "ac": 358,
+    "sid": 3442,
+    "active": false,
+    "weight": 363,
+    "cluster": 1027
+  },
+  {
+    "ip": "198.244.228.230",
+    "port": 475,
+    "ac": 355,
+    "sid": 5271,
+    "active": false,
+    "weight": 360,
+    "cluster": 27
+  },
+  {
+    "ip": "[2001:41d0:800:45e6:0:0:0:0]",
+    "port": 475,
+    "ac": 355,
+    "sid": 5271,
+    "active": false,
+    "weight": 360,
+    "cluster": 1027
+  },
+  {
+    "ip": "135.125.74.228",
+    "port": 444,
+    "ac": 170,
+    "sid": 4369,
+    "active": true,
+    "weight": 175,
+    "cluster": 11
+  },
+  {
+    "ip": "[2001:41d0:306:44e4:0:0:0:0]",
+    "port": 444,
+    "ac": 170,
+    "sid": 4369,
+    "active": true,
+    "weight": 175,
+    "cluster": 1011
+  },
+  {
+    "ip": "135.125.74.229",
+    "port": 444,
+    "ac": 353,
+    "sid": 9668,
+    "active": false,
+    "weight": 358,
+    "cluster": 11
+  },
+  {
+    "ip": "[2001:41d0:306:44e5:0:0:0:0]",
+    "port": 444,
+    "ac": 353,
+    "sid": 9668,
+    "active": false,
+    "weight": 358,
+    "cluster": 1011
+  },
+  {
+    "ip": "135.125.74.230",
+    "port": 444,
+    "ac": 359,
+    "sid": 8145,
+    "active": false,
+    "weight": 364,
+    "cluster": 11
+  },
+  {
+    "ip": "[2001:41d0:306:44e6:0:0:0:0]",
+    "port": 444,
+    "ac": 359,
+    "sid": 8145,
+    "active": false,
+    "weight": 364,
+    "cluster": 1011
+  },
+  {
+    "ip": "135.125.74.228",
+    "port": 443,
+    "ac": 343,
+    "sid": 8678,
+    "active": false,
+    "weight": 348,
+    "cluster": 11
+  },
+  {
+    "ip": "[2001:41d0:306:44e4:0:0:0:0]",
+    "port": 443,
+    "ac": 343,
+    "sid": 8678,
+    "active": false,
+    "weight": 348,
+    "cluster": 1011
+  },
+  {
+    "ip": "135.125.74.229",
+    "port": 443,
+    "ac": 359,
+    "sid": 5443,
+    "active": false,
+    "weight": 364,
+    "cluster": 11
+  },
+  {
+    "ip": "[2001:41d0:306:44e5:0:0:0:0]",
+    "port": 443,
+    "ac": 359,
+    "sid": 5443,
+    "active": false,
+    "weight": 364,
+    "cluster": 1011
+  },
+  {
+    "ip": "135.125.74.230",
+    "port": 443,
+    "ac": 357,
+    "sid": 9051,
+    "active": false,
+    "weight": 362,
+    "cluster": 11
+  },
+  {
+    "ip": "[2001:41d0:306:44e6:0:0:0:0]",
+    "port": 443,
+    "ac": 357,
+    "sid": 9051,
+    "active": false,
+    "weight": 362,
+    "cluster": 1011
+  },
+  {
+    "ip": "135.125.74.228",
+    "port": 475,
+    "ac": 359,
+    "sid": 8908,
+    "active": false,
+    "weight": 364,
+    "cluster": 11
+  },
+  {
+    "ip": "[2001:41d0:306:44e4:0:0:0:0]",
+    "port": 475,
+    "ac": 359,
+    "sid": 8908,
+    "active": false,
+    "weight": 364,
+    "cluster": 1011
+  },
+  {
+    "ip": "135.125.74.229",
+    "port": 475,
+    "ac": 355,
+    "sid": 4886,
+    "active": false,
+    "weight": 360,
+    "cluster": 11
+  },
+  {
+    "ip": "[2001:41d0:306:44e5:0:0:0:0]",
+    "port": 475,
+    "ac": 355,
+    "sid": 4886,
+    "active": false,
+    "weight": 360,
+    "cluster": 1011
+  },
+  {
+    "ip": "135.125.74.230",
+    "port": 475,
+    "ac": 351,
+    "sid": 2550,
+    "active": false,
+    "weight": 356,
+    "cluster": 11
+  },
+  {
+    "ip": "[2001:41d0:306:44e6:0:0:0:0]",
+    "port": 475,
+    "ac": 351,
+    "sid": 2550,
+    "active": false,
+    "weight": 356,
+    "cluster": 1011
+  },
+  {
+    "ip": "148.113.20.151",
+    "port": 444,
+    "ac": 152,
+    "sid": 8828,
+    "active": true,
+    "weight": 157,
+    "cluster": 4
+  },
+  {
+    "ip": "[2402:1f00:8300:c97:0:0:0:0]",
+    "port": 444,
+    "ac": 152,
+    "sid": 8828,
+    "active": true,
+    "weight": 157,
+    "cluster": 1004
+  },
+  {
+    "ip": "148.113.20.151",
+    "port": 443,
+    "ac": 31,
+    "sid": 6029,
+    "active": false,
+    "weight": 36,
+    "cluster": 4
+  },
+  {
+    "ip": "[2402:1f00:8300:c97:0:0:0:0]",
+    "port": 443,
+    "ac": 31,
+    "sid": 6029,
+    "active": false,
+    "weight": 36,
+    "cluster": 1004
+  },
+  {
+    "ip": "148.113.20.151",
+    "port": 475,
+    "ac": 360,
+    "sid": 4817,
+    "active": false,
+    "weight": 365,
+    "cluster": 4
+  },
+  {
+    "ip": "[2402:1f00:8300:c97:0:0:0:0]",
+    "port": 475,
+    "ac": 360,
+    "sid": 4817,
+    "active": false,
+    "weight": 365,
+    "cluster": 1004
+  },
+  {
+    "ip": "92.222.100.202",
+    "port": 444,
+    "ac": 43,
+    "sid": 7806,
+    "active": true,
+    "weight": 48,
+    "cluster": 12
+  },
+  {
+    "ip": "[2001:41d0:403:6aca:0:0:0:0]",
+    "port": 444,
+    "ac": 43,
+    "sid": 7806,
+    "active": true,
+    "weight": 48,
+    "cluster": 1012
+  },
+  {
+    "ip": "92.222.100.203",
+    "port": 444,
+    "ac": 355,
+    "sid": 9893,
+    "active": false,
+    "weight": 360,
+    "cluster": 12
+  },
+  {
+    "ip": "[2001:41d0:403:6acb:0:0:0:0]",
+    "port": 444,
+    "ac": 355,
+    "sid": 9893,
+    "active": false,
+    "weight": 360,
+    "cluster": 1012
+  },
+  {
+    "ip": "57.128.20.155",
+    "port": 444,
+    "ac": 360,
+    "sid": 2689,
+    "active": false,
+    "weight": 365,
+    "cluster": 12
+  },
+  {
+    "ip": "[2001:41d0:403:579b:0:0:0:0]",
+    "port": 444,
+    "ac": 360,
+    "sid": 2689,
+    "active": false,
+    "weight": 365,
+    "cluster": 1012
+  },
+  {
+    "ip": "92.222.100.202",
+    "port": 443,
+    "ac": 360,
+    "sid": 7563,
+    "active": false,
+    "weight": 365,
+    "cluster": 12
+  },
+  {
+    "ip": "[2001:41d0:403:6aca:0:0:0:0]",
+    "port": 443,
+    "ac": 360,
+    "sid": 7563,
+    "active": false,
+    "weight": 365,
+    "cluster": 1012
+  },
+  {
+    "ip": "92.222.100.203",
+    "port": 443,
+    "ac": 352,
+    "sid": 6596,
+    "active": false,
+    "weight": 357,
+    "cluster": 12
+  },
+  {
+    "ip": "[2001:41d0:403:6acb:0:0:0:0]",
+    "port": 443,
+    "ac": 352,
+    "sid": 6596,
+    "active": false,
+    "weight": 357,
+    "cluster": 1012
+  },
+  {
+    "ip": "57.128.20.155",
+    "port": 443,
+    "ac": 352,
+    "sid": 3394,
+    "active": false,
+    "weight": 357,
+    "cluster": 12
+  },
+  {
+    "ip": "[2001:41d0:403:579b:0:0:0:0]",
+    "port": 443,
+    "ac": 352,
+    "sid": 3394,
+    "active": false,
+    "weight": 357,
+    "cluster": 1012
+  },
+  {
+    "ip": "92.222.100.202",
+    "port": 475,
+    "ac": 353,
+    "sid": 5834,
+    "active": false,
+    "weight": 358,
+    "cluster": 12
+  },
+  {
+    "ip": "[2001:41d0:403:6aca:0:0:0:0]",
+    "port": 475,
+    "ac": 353,
+    "sid": 5834,
+    "active": false,
+    "weight": 358,
+    "cluster": 1012
+  },
+  {
+    "ip": "92.222.100.203",
+    "port": 475,
+    "ac": 360,
+    "sid": 8039,
+    "active": false,
+    "weight": 365,
+    "cluster": 12
+  },
+  {
+    "ip": "[2001:41d0:403:6acb:0:0:0:0]",
+    "port": 475,
+    "ac": 360,
+    "sid": 8039,
+    "active": false,
+    "weight": 365,
+    "cluster": 1012
+  },
+  {
+    "ip": "57.128.20.155",
+    "port": 475,
+    "ac": 354,
+    "sid": 3603,
+    "active": false,
+    "weight": 359,
+    "cluster": 12
+  },
+  {
+    "ip": "[2001:41d0:403:579b:0:0:0:0]",
+    "port": 475,
+    "ac": 354,
+    "sid": 3603,
+    "active": false,
+    "weight": 359,
+    "cluster": 1012
+  },
+  {
+    "ip": "102.218.213.17",
+    "port": 444,
+    "ac": 314,
+    "sid": 7376,
+    "active": true,
+    "weight": 319,
+    "cluster": 28
+  },
+  {
+    "ip": "102.218.213.17",
+    "port": 475,
+    "ac": 358,
+    "sid": 7720,
+    "active": false,
+    "weight": 363,
+    "cluster": 28
+  },
+  {
+    "ip": "102.218.213.17",
+    "port": 443,
+    "ac": 353,
+    "sid": 8492,
+    "active": false,
+    "weight": 358,
+    "cluster": 28
+  },
+  {
+    "ip": "181.41.140.146",
+    "port": 444,
+    "ac": 26,
+    "sid": 8848,
+    "active": true,
+    "weight": 31,
+    "cluster": 20
+  },
+  {
+    "ip": "181.41.140.170",
+    "port": 444,
+    "ac": 226,
+    "sid": 4571,
+    "active": true,
+    "weight": 231,
+    "cluster": 20
+  },
+  {
+    "ip": "181.41.140.178",
+    "port": 444,
+    "ac": 354,
+    "sid": 8127,
+    "active": false,
+    "weight": 359,
+    "cluster": 20
+  },
+  {
+    "ip": "181.41.140.146",
+    "port": 443,
+    "ac": 355,
+    "sid": 6041,
+    "active": false,
+    "weight": 360,
+    "cluster": 20
+  },
+  {
+    "ip": "181.41.140.170",
+    "port": 475,
+    "ac": 351,
+    "sid": 6561,
+    "active": false,
+    "weight": 356,
+    "cluster": 20
+  },
+  {
+    "ip": "181.41.140.178",
+    "port": 443,
+    "ac": 356,
+    "sid": 7031,
+    "active": false,
+    "weight": 361,
+    "cluster": 20
+  },
+  {
+    "ip": "181.41.140.146",
+    "port": 475,
+    "ac": 352,
+    "sid": 4219,
+    "active": false,
+    "weight": 357,
+    "cluster": 20
+  },
+  {
+    "ip": "181.41.140.170",
+    "port": 443,
+    "ac": 357,
+    "sid": 8979,
+    "active": false,
+    "weight": 362,
+    "cluster": 20
+  },
+  {
+    "ip": "181.41.140.178",
+    "port": 475,
+    "ac": 351,
+    "sid": 9178,
+    "active": false,
+    "weight": 356,
+    "cluster": 20
+  },
+  {
+    "ip": "144.168.36.194",
+    "port": 444,
+    "ac": 319,
+    "sid": 4292,
+    "active": true,
+    "weight": 324,
+    "cluster": 21
+  },
+  {
+    "ip": "[2604:8380:3300:3:0:0:0:2]",
+    "port": 444,
+    "ac": 319,
+    "sid": 4292,
+    "active": true,
+    "weight": 324,
+    "cluster": 1021
+  },
+  {
+    "ip": "144.168.36.90",
+    "port": 444,
+    "ac": 354,
+    "sid": 7317,
+    "active": false,
+    "weight": 359,
+    "cluster": 21
+  },
+  {
+    "ip": "[2604:8380:3300:1:0:0:0:2]",
+    "port": 444,
+    "ac": 354,
+    "sid": 7317,
+    "active": false,
+    "weight": 359,
+    "cluster": 1021
+  },
+  {
+    "ip": "144.168.36.194",
+    "port": 475,
+    "ac": 352,
+    "sid": 4917,
+    "active": false,
+    "weight": 357,
+    "cluster": 21
+  },
+  {
+    "ip": "[2604:8380:3300:3:0:0:0:2]",
+    "port": 475,
+    "ac": 352,
+    "sid": 4917,
+    "active": false,
+    "weight": 357,
+    "cluster": 1021
+  },
+  {
+    "ip": "144.168.36.90",
+    "port": 443,
+    "ac": 353,
+    "sid": 5535,
+    "active": false,
+    "weight": 358,
+    "cluster": 21
+  },
+  {
+    "ip": "[2604:8380:3300:1:0:0:0:2]",
+    "port": 443,
+    "ac": 353,
+    "sid": 5535,
+    "active": false,
+    "weight": 358,
+    "cluster": 1021
+  },
+  {
+    "ip": "144.168.36.194",
+    "port": 443,
+    "ac": 360,
+    "sid": 2817,
+    "active": false,
+    "weight": 365,
+    "cluster": 21
+  },
+  {
+    "ip": "[2604:8380:3300:3:0:0:0:2]",
+    "port": 443,
+    "ac": 360,
+    "sid": 2817,
+    "active": false,
+    "weight": 365,
+    "cluster": 1021
+  },
+  {
+    "ip": "144.168.36.90",
+    "port": 475,
+    "ac": 353,
+    "sid": 4513,
+    "active": false,
+    "weight": 358,
+    "cluster": 21
+  },
+  {
+    "ip": "[2604:8380:3300:1:0:0:0:2]",
+    "port": 475,
+    "ac": 353,
+    "sid": 4513,
+    "active": false,
+    "weight": 358,
+    "cluster": 1021
+  },
+  {
+    "ip": "94.72.180.82",
+    "port": 444,
+    "ac": 346,
+    "sid": 2878,
+    "active": true,
+    "weight": 351,
+    "cluster": 29
+  },
+  {
+    "ip": "94.72.180.82",
+    "port": 443,
+    "ac": 358,
+    "sid": 7751,
+    "active": false,
+    "weight": 363,
+    "cluster": 29
+  },
+  {
+    "ip": "94.72.180.82",
+    "port": 475,
+    "ac": 354,
+    "sid": 6960,
+    "active": false,
+    "weight": 359,
+    "cluster": 29
+  },
+  {
+    "ip": "107.155.103.54",
+    "port": 444,
+    "ac": 245,
+    "sid": 2260,
+    "active": true,
+    "weight": 250,
+    "cluster": 13
+  },
+  {
+    "ip": "[2604:8380:2900:15:0:0:0:2]",
+    "port": 444,
+    "ac": 245,
+    "sid": 2260,
+    "active": true,
+    "weight": 250,
+    "cluster": 1013
+  },
+  {
+    "ip": "107.155.103.54",
+    "port": 443,
+    "ac": 357,
+    "sid": 3402,
+    "active": false,
+    "weight": 362,
+    "cluster": 13
+  },
+  {
+    "ip": "[2604:8380:2900:15:0:0:0:2]",
+    "port": 443,
+    "ac": 357,
+    "sid": 3402,
+    "active": false,
+    "weight": 362,
+    "cluster": 1013
+  },
+  {
+    "ip": "107.155.103.54",
+    "port": 475,
+    "ac": 357,
+    "sid": 7628,
+    "active": false,
+    "weight": 362,
+    "cluster": 13
+  },
+  {
+    "ip": "[2604:8380:2900:15:0:0:0:2]",
+    "port": 475,
+    "ac": 357,
+    "sid": 7628,
+    "active": false,
+    "weight": 362,
+    "cluster": 1013
+  },
+  {
+    "ip": "66.165.238.34",
+    "port": 444,
+    "ac": 296,
+    "sid": 4371,
+    "active": true,
+    "weight": 301,
+    "cluster": 22
+  },
+  {
+    "ip": "[2604:4500:8:2ea:0:0:0:2]",
+    "port": 444,
+    "ac": 296,
+    "sid": 4371,
+    "active": true,
+    "weight": 301,
+    "cluster": 1022
+  },
+  {
+    "ip": "66.165.238.34",
+    "port": 443,
+    "ac": 355,
+    "sid": 3281,
+    "active": false,
+    "weight": 360,
+    "cluster": 22
+  },
+  {
+    "ip": "[2604:4500:8:2ea:0:0:0:2]",
+    "port": 443,
+    "ac": 355,
+    "sid": 3281,
+    "active": false,
+    "weight": 360,
+    "cluster": 1022
+  },
+  {
+    "ip": "66.165.238.34",
+    "port": 475,
+    "ac": 358,
+    "sid": 8344,
+    "active": false,
+    "weight": 363,
+    "cluster": 22
+  },
+  {
+    "ip": "[2604:4500:8:2ea:0:0:0:2]",
+    "port": 475,
+    "ac": 358,
+    "sid": 8344,
+    "active": false,
+    "weight": 363,
+    "cluster": 1022
+  },
+  {
+    "ip": "15.235.218.24",
+    "port": 444,
+    "ac": 63,
+    "sid": 2220,
+    "active": true,
+    "weight": 68,
+    "cluster": 6
+  },
+  {
+    "ip": "[2402:1f00:8001:2518:0:0:0:0]",
+    "port": 444,
+    "ac": 63,
+    "sid": 2220,
+    "active": true,
+    "weight": 68,
+    "cluster": 1006
+  },
+  {
+    "ip": "15.235.216.115",
+    "port": 444,
+    "ac": 355,
+    "sid": 5315,
+    "active": false,
+    "weight": 360,
+    "cluster": 6
+  },
+  {
+    "ip": "[2402:1f00:8001:2273:0:0:0:0]",
+    "port": 444,
+    "ac": 355,
+    "sid": 5315,
+    "active": false,
+    "weight": 360,
+    "cluster": 1006
+  },
+  {
+    "ip": "15.235.216.150",
+    "port": 444,
+    "ac": 354,
+    "sid": 4924,
+    "active": false,
+    "weight": 359,
+    "cluster": 6
+  },
+  {
+    "ip": "[2402:1f00:8001:2296:0:0:0:0]",
+    "port": 444,
+    "ac": 354,
+    "sid": 4924,
+    "active": false,
+    "weight": 359,
+    "cluster": 1006
+  },
+  {
+    "ip": "15.235.218.24",
+    "port": 443,
+    "ac": 347,
+    "sid": 7460,
+    "active": false,
+    "weight": 352,
+    "cluster": 6
+  },
+  {
+    "ip": "[2402:1f00:8001:2518:0:0:0:0]",
+    "port": 443,
+    "ac": 347,
+    "sid": 7460,
+    "active": false,
+    "weight": 352,
+    "cluster": 1006
+  },
+  {
+    "ip": "15.235.216.115",
+    "port": 443,
+    "ac": 357,
+    "sid": 6250,
+    "active": false,
+    "weight": 362,
+    "cluster": 6
+  },
+  {
+    "ip": "[2402:1f00:8001:2273:0:0:0:0]",
+    "port": 443,
+    "ac": 357,
+    "sid": 6250,
+    "active": false,
+    "weight": 362,
+    "cluster": 1006
+  },
+  {
+    "ip": "15.235.216.150",
+    "port": 443,
+    "ac": 360,
+    "sid": 8597,
+    "active": false,
+    "weight": 365,
+    "cluster": 6
+  },
+  {
+    "ip": "[2402:1f00:8001:2296:0:0:0:0]",
+    "port": 443,
+    "ac": 360,
+    "sid": 8597,
+    "active": false,
+    "weight": 365,
+    "cluster": 1006
+  },
+  {
+    "ip": "15.235.218.24",
+    "port": 475,
+    "ac": 351,
+    "sid": 2065,
+    "active": false,
+    "weight": 356,
+    "cluster": 6
+  },
+  {
+    "ip": "[2402:1f00:8001:2518:0:0:0:0]",
+    "port": 475,
+    "ac": 351,
+    "sid": 2065,
+    "active": false,
+    "weight": 356,
+    "cluster": 1006
+  },
+  {
+    "ip": "15.235.216.115",
+    "port": 475,
+    "ac": 355,
+    "sid": 2928,
+    "active": false,
+    "weight": 360,
+    "cluster": 6
+  },
+  {
+    "ip": "[2402:1f00:8001:2273:0:0:0:0]",
+    "port": 475,
+    "ac": 355,
+    "sid": 2928,
+    "active": false,
+    "weight": 360,
+    "cluster": 1006
+  },
+  {
+    "ip": "15.235.216.150",
+    "port": 475,
+    "ac": 356,
+    "sid": 6050,
+    "active": false,
+    "weight": 361,
+    "cluster": 6
+  },
+  {
+    "ip": "[2402:1f00:8001:2296:0:0:0:0]",
+    "port": 475,
+    "ac": 356,
+    "sid": 6050,
+    "active": false,
+    "weight": 361,
+    "cluster": 1006
+  },
+  {
+    "ip": "15.204.212.200",
+    "port": 444,
+    "ac": 277,
+    "sid": 7870,
+    "active": true,
+    "weight": 282,
+    "cluster": 30
+  },
+  {
+    "ip": "[2604:2dc0:100:5bc8:0:0:0:0]",
+    "port": 444,
+    "ac": 277,
+    "sid": 7870,
+    "active": true,
+    "weight": 282,
+    "cluster": 1030
+  },
+  {
+    "ip": "15.204.213.229",
+    "port": 444,
+    "ac": 351,
+    "sid": 2740,
+    "active": false,
+    "weight": 356,
+    "cluster": 30
+  },
+  {
+    "ip": "[2604:2dc0:100:5ce5:0:0:0:0]",
+    "port": 444,
+    "ac": 351,
+    "sid": 2740,
+    "active": false,
+    "weight": 356,
+    "cluster": 1030
+  },
+  {
+    "ip": "15.204.212.200",
+    "port": 443,
+    "ac": 125,
+    "sid": 6129,
+    "active": false,
+    "weight": 130,
+    "cluster": 30
+  },
+  {
+    "ip": "[2604:2dc0:100:5bc8:0:0:0:0]",
+    "port": 443,
+    "ac": 125,
+    "sid": 6129,
+    "active": false,
+    "weight": 130,
+    "cluster": 1030
+  },
+  {
+    "ip": "15.204.213.229",
+    "port": 443,
+    "ac": 352,
+    "sid": 8335,
+    "active": false,
+    "weight": 357,
+    "cluster": 30
+  },
+  {
+    "ip": "[2604:2dc0:100:5ce5:0:0:0:0]",
+    "port": 443,
+    "ac": 352,
+    "sid": 8335,
+    "active": false,
+    "weight": 357,
+    "cluster": 1030
+  },
+  {
+    "ip": "15.204.212.200",
+    "port": 475,
+    "ac": 351,
+    "sid": 4863,
+    "active": false,
+    "weight": 356,
+    "cluster": 30
+  },
+  {
+    "ip": "[2604:2dc0:100:5bc8:0:0:0:0]",
+    "port": 475,
+    "ac": 351,
+    "sid": 4863,
+    "active": false,
+    "weight": 356,
+    "cluster": 1030
+  },
+  {
+    "ip": "15.204.213.229",
+    "port": 475,
+    "ac": 357,
+    "sid": 8472,
+    "active": false,
+    "weight": 362,
+    "cluster": 30
+  },
+  {
+    "ip": "[2604:2dc0:100:5ce5:0:0:0:0]",
+    "port": 475,
+    "ac": 357,
+    "sid": 8472,
+    "active": false,
+    "weight": 362,
+    "cluster": 1030
+  },
+  {
+    "ip": "45.158.39.114",
+    "port": 444,
+    "ac": 140,
+    "sid": 5196,
+    "active": true,
+    "weight": 145,
+    "cluster": 7
+  },
+  {
+    "ip": "[2604:4500:21:6:0:0:0:4]",
+    "port": 444,
+    "ac": 140,
+    "sid": 5196,
+    "active": true,
+    "weight": 145,
+    "cluster": 1007
+  },
+  {
+    "ip": "45.158.39.122",
+    "port": 444,
+    "ac": 327,
+    "sid": 5671,
+    "active": false,
+    "weight": 332,
+    "cluster": 7
+  },
+  {
+    "ip": "[2604:4500:21:8:0:0:0:4]",
+    "port": 444,
+    "ac": 327,
+    "sid": 5671,
+    "active": false,
+    "weight": 332,
+    "cluster": 1007
+  },
+  {
+    "ip": "45.158.39.98",
+    "port": 444,
+    "ac": 356,
+    "sid": 9119,
+    "active": false,
+    "weight": 361,
+    "cluster": 7
+  },
+  {
+    "ip": "[2604:4500:21:7:0:0:0:4]",
+    "port": 444,
+    "ac": 356,
+    "sid": 9119,
+    "active": false,
+    "weight": 361,
+    "cluster": 1007
+  },
+  {
+    "ip": "45.158.39.114",
+    "port": 443,
+    "ac": 359,
+    "sid": 2819,
+    "active": false,
+    "weight": 364,
+    "cluster": 7
+  },
+  {
+    "ip": "[2604:4500:21:6:0:0:0:4]",
+    "port": 443,
+    "ac": 359,
+    "sid": 2819,
+    "active": false,
+    "weight": 364,
+    "cluster": 1007
+  },
+  {
+    "ip": "45.158.39.122",
+    "port": 443,
+    "ac": 358,
+    "sid": 5674,
+    "active": false,
+    "weight": 363,
+    "cluster": 7
+  },
+  {
+    "ip": "[2604:4500:21:8:0:0:0:4]",
+    "port": 443,
+    "ac": 358,
+    "sid": 5674,
+    "active": false,
+    "weight": 363,
+    "cluster": 1007
+  },
+  {
+    "ip": "45.158.39.98",
+    "port": 443,
+    "ac": 360,
+    "sid": 9121,
+    "active": false,
+    "weight": 365,
+    "cluster": 7
+  },
+  {
+    "ip": "[2604:4500:21:7:0:0:0:4]",
+    "port": 443,
+    "ac": 360,
+    "sid": 9121,
+    "active": false,
+    "weight": 365,
+    "cluster": 1007
+  },
+  {
+    "ip": "45.158.39.114",
+    "port": 475,
+    "ac": 353,
+    "sid": 8880,
+    "active": false,
+    "weight": 358,
+    "cluster": 7
+  },
+  {
+    "ip": "[2604:4500:21:6:0:0:0:4]",
+    "port": 475,
+    "ac": 353,
+    "sid": 8880,
+    "active": false,
+    "weight": 358,
+    "cluster": 1007
+  },
+  {
+    "ip": "45.158.39.122",
+    "port": 475,
+    "ac": 354,
+    "sid": 2484,
+    "active": false,
+    "weight": 359,
+    "cluster": 7
+  },
+  {
+    "ip": "[2604:4500:21:8:0:0:0:4]",
+    "port": 475,
+    "ac": 354,
+    "sid": 2484,
+    "active": false,
+    "weight": 359,
+    "cluster": 1007
+  },
+  {
+    "ip": "45.158.39.98",
+    "port": 475,
+    "ac": 61,
+    "sid": 6564,
+    "active": false,
+    "weight": 66,
+    "cluster": 7
+  },
+  {
+    "ip": "[2604:4500:21:7:0:0:0:4]",
+    "port": 475,
+    "ac": 61,
+    "sid": 6564,
+    "active": false,
+    "weight": 66,
+    "cluster": 1007
+  },
+  {
+    "ip": "95.216.38.155",
+    "port": 444,
+    "ac": 217,
+    "sid": 3215,
+    "active": true,
+    "weight": 222,
+    "cluster": 31
+  },
+  {
+    "ip": "[2a01:4f9:2a:26e0:0:0:0:2]",
+    "port": 444,
+    "ac": 217,
+    "sid": 3215,
+    "active": true,
+    "weight": 222,
+    "cluster": 1031
+  },
+  {
+    "ip": "95.216.39.140",
+    "port": 444,
+    "ac": 361,
+    "sid": 3739,
+    "active": false,
+    "weight": 366,
+    "cluster": 31
+  },
+  {
+    "ip": "[2a01:4f9:2a:27dd:0:0:0:2]",
+    "port": 444,
+    "ac": 361,
+    "sid": 3739,
+    "active": false,
+    "weight": 366,
+    "cluster": 1031
+  },
+  {
+    "ip": "95.216.39.141",
+    "port": 444,
+    "ac": 353,
+    "sid": 3082,
+    "active": false,
+    "weight": 358,
+    "cluster": 31
+  },
+  {
+    "ip": "[2a01:4f9:2a:27de:0:0:0:2]",
+    "port": 444,
+    "ac": 353,
+    "sid": 3082,
+    "active": false,
+    "weight": 358,
+    "cluster": 1031
+  },
+  {
+    "ip": "95.216.38.155",
+    "port": 443,
+    "ac": 345,
+    "sid": 3833,
+    "active": false,
+    "weight": 350,
+    "cluster": 31
+  },
+  {
+    "ip": "[2a01:4f9:2a:26e0:0:0:0:2]",
+    "port": 443,
+    "ac": 345,
+    "sid": 3833,
+    "active": false,
+    "weight": 350,
+    "cluster": 1031
+  },
+  {
+    "ip": "95.216.39.140",
+    "port": 443,
+    "ac": 356,
+    "sid": 4617,
+    "active": false,
+    "weight": 361,
+    "cluster": 31
+  },
+  {
+    "ip": "[2a01:4f9:2a:27dd:0:0:0:2]",
+    "port": 443,
+    "ac": 356,
+    "sid": 4617,
+    "active": false,
+    "weight": 361,
+    "cluster": 1031
+  },
+  {
+    "ip": "95.216.39.141",
+    "port": 443,
+    "ac": 359,
+    "sid": 6873,
+    "active": false,
+    "weight": 364,
+    "cluster": 31
+  },
+  {
+    "ip": "[2a01:4f9:2a:27de:0:0:0:2]",
+    "port": 443,
+    "ac": 359,
+    "sid": 6873,
+    "active": false,
+    "weight": 364,
+    "cluster": 1031
+  },
+  {
+    "ip": "95.216.38.155",
+    "port": 475,
+    "ac": 351,
+    "sid": 4192,
+    "active": false,
+    "weight": 356,
+    "cluster": 31
+  },
+  {
+    "ip": "[2a01:4f9:2a:26e0:0:0:0:2]",
+    "port": 475,
+    "ac": 351,
+    "sid": 4192,
+    "active": false,
+    "weight": 356,
+    "cluster": 1031
+  },
+  {
+    "ip": "95.216.39.140",
+    "port": 475,
+    "ac": 357,
+    "sid": 5188,
+    "active": false,
+    "weight": 362,
+    "cluster": 31
+  },
+  {
+    "ip": "[2a01:4f9:2a:27dd:0:0:0:2]",
+    "port": 475,
+    "ac": 357,
+    "sid": 5188,
+    "active": false,
+    "weight": 362,
+    "cluster": 1031
+  },
+  {
+    "ip": "95.216.39.141",
+    "port": 475,
+    "ac": 353,
+    "sid": 7989,
+    "active": false,
+    "weight": 358,
+    "cluster": 31
+  },
+  {
+    "ip": "[2a01:4f9:2a:27de:0:0:0:2]",
+    "port": 475,
+    "ac": 353,
+    "sid": 7989,
+    "active": false,
+    "weight": 358,
+    "cluster": 1031
+  }
+]
